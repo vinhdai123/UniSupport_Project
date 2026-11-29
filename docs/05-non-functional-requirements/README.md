@@ -13,7 +13,7 @@ Chính sách chỉ dùng dữ liệu giả lập với ngưỡng 0 bản ghi th�
 
 ## Màn hình dùng để đo NFR giao diện
 
-NFR-GLOBAL-02, 03 và 04 đo trên danh sách màn hình dưới đây. Ở MS-01 đến MS-04, QA kiểm các AC này trên màn hình đã giao của mốc, và mỗi module được làm VI/EN, responsive trong hạng mục báo giá của chính module đó (cột Module và FR, sheet Báo giá, [quotation.xlsx](../08-project/quotation.xlsx)). MS-05 chạy đủ 19 AC trên S01–S14. TS-117 đến TS-122 đo lại ngưỡng tổng trên bản tích hợp MS-06.
+NFR-GLOBAL-02, 03 và 04 đo trên danh sách màn hình dưới đây. Ở MS-01 đến MS-04, QA kiểm các AC này trên màn hình đã giao của mốc, và mỗi module được làm VI/EN, responsive trong hạng mục báo giá của chính module đó (cột Module và FR, sheet Báo giá, [quotation.xlsx](../08-project/quotation.xlsx)). Giờ của phần này nằm ở dòng "Giao diện VI/EN và responsive" của Q-03 đến Q-07, sheet Chi tiết effort: 4 giờ Junior Frontend mỗi màn hình dưới đây, cộng 8 giờ Senior Frontend cho khung dùng chung tại Q-03. MS-05 chạy đủ 19 AC trên S01–S14. TS-117 đến TS-122 đo lại ngưỡng tổng trên bản tích hợp MS-06.
 
 | Mã | Màn hình | Module | Giao ở mốc |
 | --- | --- | --- | --- |
