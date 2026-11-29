@@ -6,12 +6,12 @@
 
 | Nội dung | Giá trị |
 | --- | --- |
-| Phiên bản | **Baseline 3.2**, PM duyệt ngày 23/11/2026. Bản 3.0 được duyệt khi ký thỏa thuận ngày 28/09/2026. Bản 3.1 và 3.2 không đổi ngày, giá hay phạm vi. Bản 3.2 bổ sung 5 AC và tham số BR-06 đến BR-10 cho chức năng đã cam kết; các nội dung này là **đề xuất chờ trường xác nhận tại [OQ-09](open-questions.md)**. |
+| Phiên bản | **Baseline 3.2**, PM duyệt ngày 23/11/2026. Bản 3.0 được duyệt khi ký thỏa thuận ngày 28/09/2026. Bản 3.1 và 3.2 không đổi ngày, giá hay phạm vi. Bản 3.2 bổ sung 5 AC và tham số BR-06 đến BR-10 cho chức năng đã cam kết. BR-06 và BR-07 được trường xác nhận ngày 25/11/2026 (Mô phỏng). 5 AC và BR-08 đến BR-10 là **đề xuất chờ trường xác nhận tại [OQ-09](open-questions.md)**. |
 | Người duyệt | Bản 3.0: PM (Trần Vĩnh Đại) và đại diện Aurora University — Mô phỏng. Bản 3.1 và phần phân bổ giờ QA của bản 3.2: PM duyệt. 5 AC và BR-06 đến BR-10: đại diện nghiệp vụ Aurora University xác nhận tại OQ-09, vì PRD và tiêu chí nghiệm thu đã được trường xác nhận có điều kiện tại MS-01 ngày 06/11/2026 (Mô phỏng, xem [Trạng thái mốc](#trạng-thái-mốc-mô-phỏng); Proposal mục 2, 8, 9). Phân loại theo [Change Control](../11-governance/change-control.md#người-duyệt). |
 | Ngày khởi động | **05/10/2026**, thứ Hai sau khi ký thỏa thuận và nhận tạm ứng 30% ngày 28/09/2026. |
 | Thời gian và mốc cuối | 23 tuần, MS-08 ngày **12/03/2027**, bảo hành đến 11/04/2027. |
 | Sheet baseline | Hướng dẫn, Master Schedule (Gantt) chứa WBS, Milestone Matrix, Resources, RACI & Governance, SLA & Project Metrics, Risk Register, Change Log. |
-| Sheet phương án | Nghiệm thu, Kịch bản, Lịch liên mốc, Tải liên mốc, Lịch phản hồi 3 ngày, Tải phản hồi 3 ngày. Các sheet này là phương án P-01 đến P-04 chờ [OQ-08](open-questions.md), chưa thay baseline. |
+| Sheet phương án | Nghiệm thu, Kịch bản, Lịch liên mốc, Tải liên mốc, Lịch phản hồi 3 ngày, Tải phản hồi 3 ngày. Các sheet này là phương án P-01 đến P-04, không thay baseline. [OQ-08](open-questions.md) chốt ngày 27/11/2026 giữ baseline 3.2 (Mô phỏng). Các sheet được giữ làm phép thử tham khảo khi khách phản hồi chậm. |
 
 **Trình tự trước khởi động.** Proposal v2.1 và báo giá lập ngày 14/09/2026 và gửi đầu mối nhà trường cùng ngày. Aurora University xác nhận phương án và ký thỏa thuận ngày 28/09/2026. Việc soạn và trình bày Proposal là hoạt động trước hợp đồng, nằm ngoài 23 tuần và không tính vào giá. 23 tuần bắt đầu từ WBS 1.1. Bằng chứng gửi tại [Bản đã gửi khách](sent/README.md).
 
@@ -19,13 +19,16 @@ GitHub milestone MS-01 đến MS-08 và parent task dẫn tới baseline 3.2 tr�
 
 ## Trạng thái mốc (Mô phỏng)
 
-Bảng này là nơi gốc của trạng thái từng mốc trong tình huống **Mô phỏng**. Câu hỏi mở, giả định, sổ rủi ro, cột Trạng thái của sheet **Master Schedule (Gantt)** và milestone trên GitHub dẫn lại bảng này. Mốc chưa có dòng ở đây vẫn theo lịch baseline 3.2 và chưa có kết quả xác nhận.
+Bảng này là nơi gốc của trạng thái từng mốc trong tình huống **Mô phỏng**. Câu hỏi mở, giả định, sổ rủi ro, cột Trạng thái của sheet **Master Schedule (Gantt)** và milestone trên GitHub dẫn lại bảng này. Mốc chưa có dòng ở đây vẫn theo lịch baseline 3.2 và chưa có kết quả xác nhận. **Cập nhật đến ngày 27/11/2026, cuối tuần 8.**
 
 | Mốc | Trạng thái | Nội dung đã xác nhận | Còn mở sau xác nhận | Đợt thanh toán | Bằng chứng |
 | --- | --- | --- | --- | --- | --- |
 | MS-01 | **Xác nhận có điều kiện ngày 06/11/2026** | Bản đăng nhập trên Staging theo kịch bản dùng thử WBS 3.9 (FR-AUTH-01, FR-AUTH-06). PRD, Prototype và phạm vi đi kèm theo Proposal mục 5 và 8. PM gửi đủ hồ sơ ngày 30/10/2026, trường phản hồi trong 5 ngày làm việc. | Tham số OQ-03 đến OQ-06 chưa chốt. Trường đồng ý đưa vào danh sách theo dõi theo Proposal mục 8 điểm 4, hạn là cột *Hạn muộn nhất* tại [câu hỏi mở](open-questions.md). AC dùng các tham số này giữ giá trị đề xuất đến khi chốt và được kiểm lại theo kết quả. 5 AC và BR-06 đến BR-10 bổ sung ở baseline 3.2 theo dõi riêng tại OQ-09. | Đợt 2, 20% (140.000.000 VNĐ) đến hạn sau ngày xác nhận theo Proposal mục 7. Ngày thanh toán chưa ghi nhận. | Biên bản xác nhận MS-01 do đại diện nghiệp vụ Aurora University ký, lưu ở kho hồ sơ gửi khách theo [Team Charter mục 3](team-charter.md#3-công-cụ-và-nơi-lưu-thông-tin). Milestone MS-01 trên GitHub đóng cùng ngày. |
+| MS-02 | **Xác nhận ngày 27/11/2026** | Quản trị tài khoản, gán vai trò, đặt lại mật khẩu và kiểm quyền bốn vai trò trên chức năng đã có, theo kịch bản Milestone Matrix (FR-AUTH-02, FR-AUTH-03, FR-AUTH-07; WBS 3.4, 3.5, 3.7). Đặt lại mật khẩu kiểm theo BR-06 và BR-07 đã chốt ngày 25/11/2026. | Phần hạn xử lý lỗi và coverage của OQ-06 chưa chốt nên chưa dùng làm điều kiện nghiệm thu của mốc này. Quyền dữ liệu Ticket và tệp kiểm ở MS-04 (#59). | Không có đợt thanh toán (Proposal mục 5). | Email xác nhận của đại diện nghiệp vụ Aurora University, lưu cùng nơi với biên bản MS-01. Milestone MS-02 trên GitHub đóng cùng ngày. WBS 4.1 bắt đầu 30/11/2026 theo baseline. |
 
-Rủi ro R-13 đóng sau xác nhận MS-01. R-07 tiếp tục mở cho tới khi OQ-03 đến OQ-06 và OQ-09 được chốt ([Sổ rủi ro](risk-register.md)).
+**Câu hỏi mở đến hạn trong tuần 8.** BR-06 và BR-07 của OQ-09 được trường xác nhận theo giá trị đề xuất ngày 25/11/2026. OQ-08 hết hạn ngày 27/11/2026 mà khách chưa đồng ý P-03, nên giữ baseline 3.2 theo quy tắc đã ghi tại [câu hỏi mở](open-questions.md). Các mục còn mở có *hạn muộn nhất* là 27/11/2026: OQ-04, phần quyền Ticket/tệp của OQ-05, phần hạn lỗi và coverage của OQ-06, FR-STU-01/AC-04 và FR-STU-02/AC-03 của OQ-09. Mục nào chưa chốt khi WBS 4.1 bắt đầu ngày 30/11/2026 thì task phụ thuộc gắn nhãn `blocked` và PM báo trường theo mục Escalate. OQ-02 là quyết định nội bộ của ban quản lý dự án, kết quả ghi tại câu hỏi mở.
+
+Rủi ro R-13 đóng sau xác nhận MS-01. R-07 tiếp tục mở cho tới khi OQ-03 đến OQ-06 và phần còn lại của OQ-09 được chốt ([Sổ rủi ro](risk-register.md)).
 
 ## Cách chia milestone
 
@@ -75,7 +78,7 @@ PM gửi phiên bản, quyền truy cập, kịch bản và hồ sơ kiểm. Ghi
 
 Kết quả từng dòng cũng làm lộ xung đột với phụ thuộc trong Gantt. WBS 4.1 bắt đầu **30/11/2026** theo baseline, phụ thuộc **MS-02 FS**, trong khi sheet **Nghiệm thu!E7** cho ngày xác nhận muộn nhất theo kịch bản là **04/12/2026**. Vì vậy, WBS 4.1 không thể vừa bắt đầu theo baseline vừa đợi MS-02 được xác nhận theo kịch bản này. Các mốc sau cũng có thể dời qua phụ thuộc khi ngày xác nhận trước đó muộn hơn ngày bắt đầu WBS. PM cần lập lại đường găng và phân bổ sau khi xác định được ngày bắt đầu thực tế của từng công việc phụ thuộc.
 
-Không cộng cơ học số ngày trễ từng dòng thành lịch dự án: các lần gửi, phụ thuộc, công việc chạy song song, ngày nghỉ, lần gửi lại và nguồn lực theo ngày phải được tính lại cùng nhau. Trước khi OQ-08 được quyết định, baseline **23 tuần/MS-08 ngày 12/03/2027** vẫn là lịch gốc để đối chiếu. Kịch bản 5 ngày chỉ là phép thử. Phương án ba ngày cho kết quả khác và cũng chỉ là đề xuất thương lượng. PM ghi lịch áp dụng sau khi xác nhận điều kiện phản hồi, khả dụng, tác động thương mại và phê duyệt bằng văn bản tại [OQ-08](open-questions.md).
+Không cộng cơ học số ngày trễ từng dòng thành lịch dự án: các lần gửi, phụ thuộc, công việc chạy song song, ngày nghỉ, lần gửi lại và nguồn lực theo ngày phải được tính lại cùng nhau. OQ-08 chốt ngày 27/11/2026 giữ baseline **23 tuần/MS-08 ngày 12/03/2027** (Mô phỏng). Kịch bản 5 ngày chỉ là phép thử. Phương án ba ngày cho kết quả khác và không được áp dụng. Nếu sau này khách đề nghị đổi điều kiện phản hồi, PM dùng các phép thử này làm đầu vào cho [Change Control](../11-governance/change-control.md).
 
 ## Phương án P-02: lịch liên mốc (chưa áp dụng)
 
@@ -87,7 +90,7 @@ Tải thử gồm giờ triển khai và bảo hành gốc, dự phòng ở tu�
 
 ## Phương án P-03: phản hồi 3 ngày (đề xuất thương lượng OQ-08)
 
-P-03 chưa thay baseline. Đây là phương án ban quản lý chọn để thương lượng tại OQ-08: khách phản hồi trong 3 ngày làm việc sau khi nhận đủ hồ sơ. Sheet **Lịch phản hồi 3 ngày** tính lại WBS theo ngày làm việc qua toàn chuỗi và giữ hai ngày ký MS-08 sau khi hết hạn phản hồi. WBS 3.8 tiếp tục chạy độc lập với xác nhận MS-02, WBS 6.4 bắt đầu sau xác nhận MS-04.
+P-03 không thay baseline. Đây là phương án ban quản lý chọn để thương lượng tại OQ-08: khách phản hồi trong 3 ngày làm việc sau khi nhận đủ hồ sơ. Đến hạn 27/11/2026 khách chưa đồng ý, nên OQ-08 chốt giữ baseline 3.2 (Mô phỏng). Phần dưới giữ cách tính để tham khảo. Sheet **Lịch phản hồi 3 ngày** tính lại WBS theo ngày làm việc qua toàn chuỗi và giữ hai ngày ký MS-08 sau khi hết hạn phản hồi. WBS 3.8 tiếp tục chạy độc lập với xác nhận MS-02, WBS 6.4 bắt đầu sau xác nhận MS-04.
 
 Nếu khách đồng ý ở cuối mỗi cửa sổ, lịch chưa tính ngày nghỉ hoặc lần gửi lại, MS-08 dự kiến ký **19/04/2027**, tuần **29**. Bảo hành bắt đầu **20/04/2027** và kết thúc **19/05/2027** theo giả định ngày ký này. Sheet **Tải phản hồi 3 ngày** phân bổ lại giờ WBS theo tuần/vai trò và cộng 14 giờ PM/BA đề xuất. Mô phỏng không có dòng tuần/vai trò vượt khả dụng. PM cần kiểm khả dụng theo ngày, lịch nghỉ, chi phí thực tế và xác nhận của khách trước khi đổi baseline.
 
@@ -105,7 +108,9 @@ Phương án P-04 (bổ sung cho P-03) chuyển 3 giờ DevOps của WBS 9.2 t�
 | **Khả dụng thực hiện** | DevOps và PM xác nhận các cửa sổ 08, 09 và 12/04. Mỗi ngày dùng 8/8 giờ theo **Tải phản hồi 3 ngày!H6:O8**. Kiểm thứ tự 9.1 → 9.2, khả dụng QA sau bàn giao và mốc gửi đủ hồ sơ nếu một cửa sổ bị hụt. |
 | **Tác động thương mại** | PM tính chi phí 14 giờ PM/BA tăng thêm theo định mức nội bộ được phê duyệt, cộng chi phí môi trường/dịch vụ và chi phí giữ người phát sinh theo lịch mới. Đối chiếu cả thời hạn bảo hành được dời và giá bán 700 triệu để ghi quyết định giữ giá hay trình điều chỉnh. Lưu căn cứ chi phí trong hồ sơ nội bộ. |
 
-Khi có đủ quyết định thương mại và xác nhận lịch, PM đồng bộ [Proposal](proposal.docx), [báo giá](quotation.xlsx), Master Plan, [roadmap](../10-product-management/roadmap.md) và milestone GitHub. Nếu lịch hoặc giá đã cam kết cần đổi, áp dụng [Change Control](../11-governance/change-control.md).
+**Kết quả (Mô phỏng):** OQ-08 hết hạn ngày 27/11/2026 mà Aurora University chưa đồng ý P-03, nên giữ baseline 3.2. Proposal, báo giá, roadmap và milestone GitHub không đổi. Bảng trên giữ lại làm căn cứ nếu khách đề nghị lại.
+
+Nếu sau này hai bên thống nhất đổi lịch, PM đồng bộ [Proposal](proposal.docx), [báo giá](quotation.xlsx), Master Plan, [roadmap](../10-product-management/roadmap.md) và milestone GitHub. Nếu lịch hoặc giá đã cam kết cần đổi, áp dụng [Change Control](../11-governance/change-control.md).
 
 ## Thay đổi kế hoạch
 
