@@ -134,18 +134,7 @@ Chỉ số giá trị dùng sau khi hệ thống vào vận hành có mã `SM-01
 
 Các số liệu vận hành như tỷ lệ hoàn thành, Ticket tồn đọng và thời gian xử lý trung bình là nội dung Dashboard theo [FR-RPT-01](../03-modules/M05-dashboard-report/prd.md). Chúng là nguồn dữ liệu cho chỉ số giá trị, không tạo thêm phạm vi chức năng.
 
----|---|---|
-| SM-01 | Ticket Completion Rate | Tỷ lệ Ticket hoàn thành |
-| SM-02 | Overdue Ticket Rate | Tỷ lệ Ticket quá thời hạn xử lý |
-| SM-03 | Average Processing Time | Thời gian xử lý Ticket trung bình |
-| SM-04 | Ticket Backlog | Số lượng Ticket tồn đọng |
-| SM-05 | Student Satisfaction | Mức độ hài lòng của Sinh viên |
-
-> Target value, công thức tính và kỳ đánh giá:
-> **TBD – Pending Confirmation**.
-
-Các metric trên không tự tạo thêm phạm vi chức năng.
-Chúng sử dụng dữ liệu từ Dashboard & Reporting đã nằm trong In-Scope.
+Số liệu vận hành của Dashboard không dùng mã `SM-xx`. Chúng được gọi theo tên và theo AC của FR-RPT-01 đến FR-RPT-05, để mỗi mã `SM-xx` chỉ có một nghĩa như tại nơi gốc.
 
 ---
 
