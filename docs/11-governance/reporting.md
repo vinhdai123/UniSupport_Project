@@ -65,4 +65,4 @@ graph TD
 
 ## Báo cáo minh họa
 
-[Báo cáo tuần Mô phỏng](weekly-report-example.md) áp dụng mẫu với dữ liệu giả định và quyết định chờ duyệt.
+[Báo cáo tuần Mô phỏng](weekly-report-example.md) áp dụng mẫu cho tuần 1 (khởi động) và tuần 8 (sau xác nhận MS-02, escalate các câu hỏi mở quá hạn).
