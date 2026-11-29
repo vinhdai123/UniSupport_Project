@@ -4,7 +4,7 @@ Phiên bản 2.4 — dự thảo ngày 18/11/2026
 
 Dự án UniSupport triển khai hệ thống hỗ trợ sinh viên cho Aurora University (Mô phỏng), quy mô khoảng 3.000 sinh viên. Charter quy định trách nhiệm, phối hợp, quyết định, xử lý bất đồng và quản lý thay đổi của ban quản lý dự án UniSupport trong suốt dự án.
 
-**Trạng thái.** Bản 2.4 đang chờ ban quản lý dự án thông qua. Danh sách thành viên, trưởng nhóm và mảng phụ trách theo [README](../../README.md#thành-viên-nhóm-thực-hiện). Lịch họp được ghi ở tài liệu Reporting. Các quy tắc phối hợp, dự phòng và thẩm quyền mới trong bản này là đề xuất. Xem mục 11 để kiểm tra bằng chứng xác nhận và ngày hiệu lực.
+**Trạng thái.** Bản 2.4 được ban quản lý dự án thông qua toàn bộ ngày 27/11/2026 tại buổi họp nhóm, hiệu lực từ cùng ngày. Danh sách thành viên, trưởng nhóm và mảng phụ trách theo [README](../../README.md#thành-viên-nhóm-thực-hiện). Lịch họp được ghi ở tài liệu Reporting. Xem mục 11 để kiểm tra bằng chứng xác nhận và ngày hiệu lực.
 
 ## 1. Mục tiêu và nguyên tắc phối hợp
 
@@ -23,7 +23,7 @@ Ban quản lý dự án chịu trách nhiệm giữ bộ hồ sơ dự án nhấ
 
 Ban quản lý dự án gồm Trần Vĩnh Đại, Nguyễn Thành An, Phùng Ngô Huy Bảo và Huỳnh Hữu Như Mẫn. Trần Vĩnh Đại là trưởng ban, đồng thời là đầu mối PM với Aurora University. Mảng phụ trách trong bảng khớp với README. Tra người dự phòng theo từng đầu ra tại mục 2.3.
 
-| Thành viên | Mảng phụ trách đề xuất | Trách nhiệm chính |
+| Thành viên | Mảng phụ trách | Trách nhiệm chính |
 | --- | --- | --- |
 | Trần Vĩnh Đại | Proposal, quản lý chất lượng và quản lý sản phẩm | Điều phối với vai trò trưởng nhóm, duy trì Proposal, Quality Plan, test/RTM và tài liệu quản lý sản phẩm |
 | Nguyễn Thành An | Team Charter và Git | Duy trì Charter, tổ chức repo và quy trình Issue, branch, PR, review và merge theo quyền được nhóm xác nhận |
@@ -52,7 +52,7 @@ Giờ huy động, effort và dự phòng theo vai trò được quản lý tạ
 
 ### 2.3. Trách nhiệm đối với từng tài liệu
 
-Người chịu trách nhiệm chính theo mảng trong README. Reviewer và người dự phòng dưới đây là đề xuất cần nhóm xác nhận.
+Người chịu trách nhiệm chính theo mảng trong README. Reviewer và người dự phòng dưới đây được thông qua cùng bản 2.4.
 
 | Tài liệu | Người chịu trách nhiệm chính | Reviewer chính | Người dự phòng |
 | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ Bảng này là nguồn duy nhất để xác định người dự phòng của
 | Email | Trao đổi và xác nhận chính thức với khách hàng trong tình huống dự án | PM tổng hợp và lưu xác nhận theo quyền truy cập |
 | Figma | Wireframe, prototype và thiết kế | Ghi phiên bản, phạm vi review và trạng thái xác nhận |
 | Postman / Swagger trong kế hoạch kỹ thuật | API contract, mock và mô tả request/response | Gắn phiên bản yêu cầu và công việc liên quan |
-Việc chọn GitHub Issue làm kênh trao đổi có lưu vết mặc định là đề xuất của bản Charter này. Khi nhóm bổ sung kênh chat, ghi tên kênh và cách liên hệ khẩn trong quyết định thông qua Charter. Sự cố khẩn được báo bằng cuộc gọi trực tiếp tới đầu mối phụ trách, sau đó lưu nội dung vào Issue.
+Việc chọn GitHub Issue làm kênh trao đổi có lưu vết mặc định được thông qua cùng bản Charter này. Khi nhóm bổ sung kênh chat, ghi tên kênh và cách liên hệ khẩn trong quyết định thông qua Charter. Sự cố khẩn được báo bằng cuộc gọi trực tiếp tới đầu mối phụ trách, sau đó lưu nội dung vào Issue.
 
 Bản gốc của Charter nằm tại `docs/08-project/team-charter.md` và được dẫn từ [README gốc](../../README.md) và [mục lục tài liệu](../README.md).
 
@@ -108,9 +108,9 @@ Kế hoạch chi phí và lợi nhuận nội bộ được lưu trong vùng h�
 | Kế hoạch chất lượng và tiêu chí kiểm | Người phụ trách chất lượng hoặc QA Mô phỏng | Ban quản lý xác nhận tài liệu nội bộ, khách hàng xác nhận điều kiện nghiệm thu liên quan theo Proposal |
 | Điều chỉnh effort, phân bổ nhân sự hoặc thứ tự task trong kế hoạch thực thi Mô phỏng | Người phụ trách kế hoạch | PM quyết định điều chỉnh nội bộ trong phạm vi thẩm quyền theo [Change Control](../11-governance/change-control.md#người-duyệt). Thay đổi cam kết được trình theo mục 4.3 |
 | Thay đổi phạm vi, giá, hạn hoặc điều kiện nghiệm thu đã cam kết | PM tổng hợp đánh giá tác động | Đại diện có thẩm quyền của Project Team và Aurora University xác nhận bằng văn bản |
-| Thông qua hoặc thay đổi Charter | Trưởng nhóm tổng hợp ý kiến | Đề xuất cần ít nhất 3 trong 4 thành viên đồng ý, ghi rõ ý kiến và ngày áp dụng |
+| Thông qua hoặc thay đổi Charter | Trưởng nhóm tổng hợp ý kiến | Cần ít nhất 3 trong 4 thành viên đồng ý, ghi rõ ý kiến và ngày áp dụng |
 
-Quy tắc 3 trong 4 là đề xuất cần nhóm xác nhận. Thành viên vắng được gửi ý kiến bằng văn bản. Khi chưa đủ xác nhận, người điều phối ghi phần chưa thống nhất và tổ chức trao đổi tiếp. Thẩm quyền kết luận khi có xung đột lợi ích và cách xử lý khi quá hạn được quy định tại mục 7.1.
+Quy tắc 3 trong 4 được thông qua cùng bản 2.4. Thành viên vắng được gửi ý kiến bằng văn bản. Khi chưa đủ xác nhận, người điều phối ghi phần chưa thống nhất và tổ chức trao đổi tiếp. Thẩm quyền kết luận khi có xung đột lợi ích và cách xử lý khi quá hạn được quy định tại mục 7.1.
 
 ### 4.2. Ghi nhận quyết định
 
@@ -128,7 +128,7 @@ Với các điểm PRD đã được review như trạng thái mở lại Ticket
 
 | Hoạt động | Lịch hoặc thời điểm | Chủ trì và đầu ra |
 | --- | --- | --- |
-| Cập nhật trước họp ngày | Trước 08:40 mỗi ngày làm việc · đề xuất tại Charter | Người thực hiện cập nhật Issue về kết quả, giờ công, ETA và blocker |
+| Cập nhật trước họp ngày | Trước 08:40 mỗi ngày làm việc · theo Charter | Người thực hiện cập nhật Issue về kết quả, giờ công, ETA và blocker |
 | Họp điều phối ngày | 08:45–09:00 các ngày làm việc trên Google Meet | PM điều phối, ghi người xử lý và thời hạn cho vấn đề phát sinh |
 | Họp tuần | Thứ Sáu 15:00–15:45 trên Google Meet | PM tổng hợp tiến độ, nguồn lực, chất lượng, rủi ro và kế hoạch tuần sau |
 | Review tài liệu | Theo hạn trong Issue và trước lần bàn giao liên quan | Chủ tài liệu gửi phiên bản, reviewer ghi nhận xét và kết quả xử lý |
@@ -137,13 +137,13 @@ Với các điểm PRD đã được review như trạng thái mở lại Ticket
 
 Giờ trong lịch dùng múi giờ Việt Nam, UTC+7. Khả dụng thực tế và giờ vắng được ghi ở Resources. Trưởng nhóm cùng từng thành viên xác nhận khung giờ phối hợp chung khi duyệt Charter.
 
-Charter đề xuất phản hồi vấn đề thông thường trong ngày làm việc. Với sự cố nghiêm trọng trong khung giờ phối hợp đã thống nhất, Charter đề xuất xác nhận tiếp nhận và giao hướng xử lý ban đầu trong 30 phút kể từ lúc đầu mối nhận báo cáo. Ngoài khung giờ đó, đầu mối xác nhận khi tiếp nhận cuộc gọi và ghi thời điểm cập nhật tiếp theo. Việc báo ngay khi phát hiện tuân theo Reporting.
+Charter quy định phản hồi vấn đề thông thường trong ngày làm việc. Với sự cố nghiêm trọng trong khung giờ phối hợp đã thống nhất, Charter quy định xác nhận tiếp nhận và giao hướng xử lý ban đầu trong 30 phút kể từ lúc đầu mối nhận báo cáo. Ngoài khung giờ đó, đầu mối xác nhận khi tiếp nhận cuộc gọi và ghi thời điểm cập nhật tiếp theo. Việc báo ngay khi phát hiện tuân theo Reporting.
 
 Người vắng họp báo đầu mối, gửi cập nhật trước cuộc họp khi có thể và đọc biên bản sau đó. Các quyết định ảnh hưởng công việc của người vắng phải được gửi trực tiếp để người đó xác nhận đã nhận thông tin.
 
 ## 6. Vắng dài ngày và bàn giao công việc
 
-Ngưỡng kích hoạt đề xuất là vắng dự kiến từ một ngày làm việc trở lên, hoặc vắng khi cần quyết định, review hay bàn giao. Khi công việc có nguy cơ gián đoạn, người phát hiện báo ngay cho trưởng nhóm. Nếu trưởng nhóm vắng, báo các thành viên còn lại trên Issue.
+Ngưỡng kích hoạt là vắng dự kiến từ một ngày làm việc trở lên, hoặc vắng khi cần quyết định, review hay bàn giao. Khi công việc có nguy cơ gián đoạn, người phát hiện báo ngay cho trưởng nhóm. Nếu trưởng nhóm vắng, báo các thành viên còn lại trên Issue.
 
 **Đầu mối điều phối nội bộ.** Khi trưởng nhóm có mặt, trưởng nhóm điều phối. Khi trưởng nhóm vắng, các thành viên có mặt chọn một điều phối viên tạm thời và ghi tên, phạm vi, thời hạn ủy quyền trong Issue. Nếu chưa thống nhất được hoặc chỉ còn một người có mặt, người đầu tiên có thể nhận việc theo thứ tự **An → Bảo → Mẫn → Đại** làm điều phối viên tạm thời. Nếu chưa có ai có thể nhận điều phối, người phát hiện ghi `Blocked` trên Issue và hẹn xem xét lại khi có thành viên khả dụng.
 
@@ -160,12 +160,12 @@ Nếu người giữ báo giá vắng, người được xác nhận tiếp nh�
 
 ### 7.1. Bất đồng giữa thành viên
 
-Hai bên ghi rõ nội dung đang tranh luận, nguồn yêu cầu, bằng chứng và phương án cùng tác động trong Issue. Đầu mối phụ trách tổ chức trao đổi để thống nhất cách xử lý. Mốc xử lý nội bộ đề xuất là trong một ngày làm việc từ khi đủ thông tin, hoặc sớm hơn theo hạn của công việc phụ thuộc.
+Hai bên ghi rõ nội dung đang tranh luận, nguồn yêu cầu, bằng chứng và phương án cùng tác động trong Issue. Đầu mối phụ trách tổ chức trao đổi để thống nhất cách xử lý. Mốc xử lý nội bộ là trong một ngày làm việc từ khi đủ thông tin, hoặc sớm hơn theo hạn của công việc phụ thuộc.
 
-Nếu trao đổi chưa có đồng thuận, áp dụng cơ chế đề xuất sau.
+Nếu trao đổi chưa có đồng thuận, áp dụng cơ chế sau.
 
 1. Người có thẩm quyền theo mục 4.1 kết luận trong phạm vi của mình nếu có thể xử lý độc lập. Một người được xem là có liên quan trực tiếp khi là bên tranh chấp hoặc khi kết luận sẽ quyết định trách nhiệm cá nhân của chính họ trong vụ việc.
-2. Với bất đồng nội bộ về tài liệu, ghi các đầu ra bị ảnh hưởng vào một Issue. Khi vụ việc liên quan nhiều đầu ra có người phụ trách khác nhau, trưởng nhóm là người có thẩm quyền ở bước 1. Nếu người có thẩm quyền vắng hoặc liên quan trực tiếp, lập danh sách người dự phòng của tất cả đầu ra theo mục 2.3, gộp tên trùng và loại người vắng hoặc liên quan trực tiếp. Chọn đúng một người từ danh sách theo thứ tự đề xuất **An → Bảo → Mẫn → Đại**. Nếu danh sách này rỗng, áp dụng cùng thứ tự cho những thành viên còn lại đủ điều kiện. Người được chọn tham vấn nhóm, kết luận trong phạm vi điều phối nội bộ và ghi căn cứ cùng ý kiến còn khác biệt vào Issue.
+2. Với bất đồng nội bộ về tài liệu, ghi các đầu ra bị ảnh hưởng vào một Issue. Khi vụ việc liên quan nhiều đầu ra có người phụ trách khác nhau, trưởng nhóm là người có thẩm quyền ở bước 1. Nếu người có thẩm quyền vắng hoặc liên quan trực tiếp, lập danh sách người dự phòng của tất cả đầu ra theo mục 2.3, gộp tên trùng và loại người vắng hoặc liên quan trực tiếp. Chọn đúng một người từ danh sách theo thứ tự **An → Bảo → Mẫn → Đại**. Nếu danh sách này rỗng, áp dụng cùng thứ tự cho những thành viên còn lại đủ điều kiện. Người được chọn tham vấn nhóm, kết luận trong phạm vi điều phối nội bộ và ghi căn cứ cùng ý kiến còn khác biệt vào Issue.
 3. Khi hết hạn một ngày làm việc mà chưa có kết luận, hoặc không có người đủ điều kiện, đánh dấu các công việc phụ thuộc là `Blocked`, giữ bản đã được xác nhận gần nhất và tiếp tục các việc độc lập. Người ghi nhận Issue cập nhật tác động và hẹn lần xem xét tiếp theo vào ngày làm việc kế tiếp. Nếu tất cả người đủ điều kiện đều vắng, áp dụng lại thứ tự chọn khi có người trở lại. Nếu mọi thành viên đều có liên quan trực tiếp, nhóm có thể thống nhất phương án bằng văn bản hoặc cùng chỉ định người trung lập để kết luận trong phạm vi điều phối nội bộ. Công việc phụ thuộc tiếp tục khi có quyết định được ghi vào Issue.
 4. Phạm vi kết luận nội bộ giới hạn ở cam kết hiện hành. Thay đổi Charter theo mục 11. Thay đổi cam kết khách hàng được PM trình theo mục 4.3 và chờ phê duyệt trước khi áp dụng.
 
@@ -197,7 +197,7 @@ Khi trễ hạn, owner ghi nguyên nhân, ảnh hưởng và ETA đề xuất. V
 
 ## 9. Branch, PR, review và merge
 
-Các quy tắc chi tiết dưới đây là phương án đề xuất cho nhóm thông qua và cấu hình quyền tương ứng.
+Các quy tắc chi tiết dưới đây được thông qua cùng bản 2.4. Người quản lý repo cấu hình quyền tương ứng.
 
 ### 9.1. Branch và commit
 
@@ -223,7 +223,7 @@ Các nhận xét cần sửa phải được xử lý hoặc có kết luận đ
 
 ### 9.4. Thẩm quyền merge
 
-| Loại PR | Nhánh đích | Phê duyệt bắt buộc | Người merge đề xuất |
+| Loại PR | Nhánh đích | Phê duyệt bắt buộc | Người merge |
 | --- | --- | --- | --- |
 | Tài liệu | `main` | Ít nhất một reviewer độc lập theo mục 9.3 | Trần Vĩnh Đại, Huỳnh Hữu Như Mẫn thay khi Đại vắng hoặc được chuyển quyền |
 | Feature hoặc bugfix trong kế hoạch Mô phỏng | `develop` | Technical Lead review và approve PR của Developer theo [Quality Plan, mục Tiêu chuẩn Code Review](../09-quality/quality-plan.md) | Technical Lead hoặc người thực thi được Lead ủy quyền trên PR |
@@ -247,15 +247,15 @@ Quyền chỉnh sửa được cấp theo nhiệm vụ. Quyền với dữ liệ
 
 ## 11. Xác nhận và duy trì Charter
 
-**Bản 2.4 — chờ thông qua.** Bằng chứng thông qua, phạm vi đã duyệt và ngày hiệu lực đang chờ nhóm ghi nhận. [PR #103](https://github.com/vinhdai123/UniSupport_Project/pull/103) là hồ sơ tích hợp bản 2.1. Quyết định áp dụng bản 2.4 cần có bản ghi biểu quyết riêng.
+**Bản 2.4 — đã thông qua ngày 27/11/2026.** Ban quản lý dự án thông qua toàn bộ các điều khoản dưới đây tại buổi họp nhóm ngày 27/11/2026. Biên bản họp lưu trên Google Drive theo mục 3. Hiệu lực từ 27/11/2026. [PR #103](https://github.com/vinhdai123/UniSupport_Project/pull/103) là hồ sơ tích hợp bản 2.1. Quyết định áp dụng bản 2.4 được ghi tại [OQ-02](open-questions.md).
 
-| Nội dung bản 2.4 cần xác nhận | Vị trí | Kết luận |
+| Nội dung bản 2.4 | Vị trí | Kết luận |
 | --- | --- | --- |
-| Người dự phòng theo tài liệu, quyền điều phối nội bộ và cơ chế thay reviewer | Mục 2, 4, 6, 8 và 9.3 | Chờ biểu quyết |
-| Người có quyền kết luận khi có xung đột lợi ích, thứ tự thay thế và cách xử lý quá hạn | Mục 4 và 7 | Chờ biểu quyết |
-| Kênh liên hệ khẩn, khung giờ phối hợp và các mốc nội bộ đề xuất | Mục 3 và 5 | Chờ biểu quyết |
-| Quy tắc đề xuất ít nhất 3 trong 4 thành viên đồng ý để thông qua hoặc sửa Charter | Mục 11 | Chờ biểu quyết |
-| Người merge PR tài liệu và code, người phê duyệt, quyền repo và luồng PR phát hành thông thường | Mục 9 | Chờ biểu quyết |
+| Người dự phòng theo tài liệu, quyền điều phối nội bộ và cơ chế thay reviewer | Mục 2, 4, 6, 8 và 9.3 | Thông qua 27/11/2026 |
+| Người có quyền kết luận khi có xung đột lợi ích, thứ tự thay thế và cách xử lý quá hạn | Mục 4 và 7 | Thông qua 27/11/2026 |
+| Kênh liên hệ khẩn, khung giờ phối hợp và các mốc nội bộ | Mục 3 và 5 | Thông qua 27/11/2026 |
+| Quy tắc ít nhất 3 trong 4 thành viên đồng ý để thông qua hoặc sửa Charter | Mục 11 | Thông qua 27/11/2026 |
+| Người merge PR tài liệu và code, người phê duyệt, quyền repo và luồng PR phát hành thông thường | Mục 9 | Thông qua 27/11/2026 |
 
 Trưởng nhóm tổng hợp trong Issue, PR hoặc biên bản có liên kết. Bản ghi nêu phiên bản, ý kiến từng thành viên, các điều khoản được thông qua, các điều khoản còn mở, người chịu trách nhiệm và ngày hiệu lực. Sau khi có quyết định, chủ tài liệu cập nhật các dòng tương ứng, trạng thái đầu file và liên kết bằng chứng tại [OQ-02](open-questions.md). Nếu nhóm duyệt từng phần, ghi phiên bản và ngày hiệu lực cho từng phần, các phần còn mở tiếp tục mang trạng thái đề xuất.
 
