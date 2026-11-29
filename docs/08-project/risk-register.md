@@ -16,7 +16,7 @@ Bảng tra theo sheet **Risk Register** trong [Master Plan](master-plan.xlsx). P
 
 ## Ba rủi ro ưu tiên cao nhất
 
-1. **R-07** (16): thông số nghiệp vụ chưa chốt. MS-01 được xác nhận có điều kiện ngày 06/11/2026 (Mô phỏng), nhưng OQ-03 đến OQ-06 còn trong danh sách theo dõi và OQ-09 vẫn mở, nên AC, test và cổng chất lượng có thể chưa có giá trị khi kiểm.
+1. **R-07** (16): thông số nghiệp vụ chưa chốt. MS-01 được xác nhận có điều kiện ngày 06/11/2026 (Mô phỏng), nhưng OQ-03 đến OQ-06 còn trong danh sách theo dõi và OQ-09 mới chốt BR-06, BR-07 (25/11/2026), nên AC, test và cổng chất lượng có thể chưa có giá trị khi kiểm.
 2. **R-10** (16): khách phản hồi chậm hơn giả định. Phương án P-01 cho thấy hạn phản hồi 5 ngày làm WBS 4.1 vướng xác nhận MS-02.
 3. **R-02** và **R-08** (15): sai quyền làm lộ dữ liệu; Production chưa sẵn sàng làm trễ Go-live. R-08 là rủi ro trực tiếp nhất với ngày MS-08.
 

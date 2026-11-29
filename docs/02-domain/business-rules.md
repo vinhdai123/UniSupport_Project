@@ -176,7 +176,7 @@ Sinh viên được phép mở lại Ticket đã hoàn thành trong khoảng th�
 
 Khi mật khẩu không đạt, hệ thống nêu từng điều kiện còn thiếu.
 
-**Trạng thái:** Đề xuất, chốt tại [OQ-09](../08-project/open-questions.md).
+**Trạng thái:** Đã chốt ngày 25/11/2026. Đại diện CNTT Aurora University xác nhận theo giá trị đề xuất tại [OQ-09](../08-project/open-questions.md) (Mô phỏng).
 
 ---
 
@@ -187,7 +187,7 @@ Khi mật khẩu không đạt, hệ thống nêu từng điều kiện còn thi
 - Yêu cầu mới làm vô hiệu liên kết cũ chưa dùng của cùng tài khoản.
 - Phản hồi trên màn hình giống nhau dù tài khoản có tồn tại hay không.
 
-**Trạng thái:** Đề xuất, chốt tại [OQ-09](../08-project/open-questions.md).
+**Trạng thái:** Đã chốt ngày 25/11/2026. Đại diện CNTT Aurora University xác nhận theo giá trị đề xuất tại [OQ-09](../08-project/open-questions.md) (Mô phỏng).
 
 ---
 
