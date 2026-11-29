@@ -16,7 +16,7 @@ Bảng tra theo sheet **Risk Register** trong [Master Plan](master-plan.xlsx). P
 
 ## Ba rủi ro ưu tiên cao nhất
 
-1. **R-07** (16): thông số nghiệp vụ chưa chốt. OQ-03 đến OQ-06 và OQ-09 vẫn mở sau mốc khóa PRD, nên AC, test và cổng chất lượng có thể chưa có giá trị khi kiểm.
+1. **R-07** (16): thông số nghiệp vụ chưa chốt. MS-01 được xác nhận có điều kiện ngày 06/11/2026 (Mô phỏng), nhưng OQ-03 đến OQ-06 còn trong danh sách theo dõi và OQ-09 vẫn mở, nên AC, test và cổng chất lượng có thể chưa có giá trị khi kiểm.
 2. **R-10** (16): khách phản hồi chậm hơn giả định. Phương án P-01 cho thấy hạn phản hồi 5 ngày làm WBS 4.1 vướng xác nhận MS-02.
 3. **R-02** và **R-08** (15): sai quyền làm lộ dữ liệu; Production chưa sẵn sàng làm trễ Go-live. R-08 là rủi ro trực tiếp nhất với ngày MS-08.
 
@@ -35,5 +35,5 @@ Bảng tra theo sheet **Risk Register** trong [Master Plan](master-plan.xlsx). P
 | 9 | `R-09` | Kiểm thử hồi quy hoặc sửa lỗi bị lấn bởi công việc phát triển. | 3 | 3 | 9 | Trung bình | Lỗi cũ quay lại và ảnh hưởng các lần bàn giao. | QA Tester | Giữ effort test/fix trong WBS và báo giá. Kiểm phiên bản, lỗi còn tồn và hồi quy trước từng MS; chưa trình bàn giao khi thiếu kiểm tra cần thiết. | Mở — mô phỏng | 3.5, 4.2, 4.6, 6.3, 7.4 |
 | 10 | `R-04` | Tải đồng thời và dữ liệu thực tế khác giả định thiết kế. | 2 | 4 | 8 | Trung bình | Tra cứu, báo cáo hoặc thao tác Ticket chậm, ảnh hưởng nghiệm thu. | Tech Lead | Chốt tải và chỉ tiêu trong PRD tại MS-01. Chuẩn bị dữ liệu mô phỏng, kiểm hiệu năng và tối ưu trước MS-06; đánh giá CR nếu quy mô thay đổi. | Mở — mô phỏng | 2.1, 6.1, 7.2 |
 | 11 | `R-06` | Nhân sự mô phỏng không huy động đủ hoặc tuần kín tải không còn khoảng trống. | 2 | 4 | 8 | Trung bình | Không giữ được lịch hoặc phải bổ sung kinh phí và nguồn lực. | PM | Kiểm bảng tải tuần, nghỉ phép và việc khác. Ưu tiên đầu ra, chia lại việc trong vai trò hoặc dùng dự phòng được duyệt; đánh giá CR nếu thiếu năng lực. | Mở — mô phỏng | Resources, CR.01 |
-| 12 | `R-13` | Luồng đăng nhập, tài khoản thử hoặc Staging chậm sẵn sàng cho MS-01. | 2 | 4 | 8 | Trung bình | Khách thiếu bản dùng thử tuần 5 và phản hồi nghiệp vụ bị chậm. | PM / BA | Xác nhận luồng ưu tiên cuối tuần 2, dựng môi trường tuần 3, kiểm bản tích hợp cuối tuần 4. Theo dõi công việc 3.1–3.6 và điều phối sớm khi lệch lịch. | Mở — mô phỏng | 1.4, 3.1, 3.3, 3.6, MS-01 |
+| 12 | `R-13` | Luồng đăng nhập, tài khoản thử hoặc Staging chậm sẵn sàng cho MS-01. | 2 | 4 | 8 | Trung bình | Khách thiếu bản dùng thử tuần 5 và phản hồi nghiệp vụ bị chậm. | PM / BA | Xác nhận luồng ưu tiên cuối tuần 2, dựng môi trường tuần 3, kiểm bản tích hợp cuối tuần 4. Theo dõi công việc 3.1–3.6 và điều phối sớm khi lệch lịch. | Đóng — mô phỏng: MS-01 xác nhận ngày 06/11/2026 | 1.4, 3.1, 3.3, 3.6, MS-01 |
 | 13 | `R-11` | 98 giờ dự trù bảo hành không đủ với lỗi phát sinh sau bàn giao. | 2 | 2 | 4 | Thấp | Tốn thêm nguồn lực để thực hiện nghĩa vụ bảo hành. | PM | Theo dõi lỗi và huy động phù hợp trong 30 ngày. Phân biệt lỗi trong phạm vi với chức năng mới; giờ dự trù không giới hạn nghĩa vụ bảo hành. | Mở — mô phỏng | BH.01, Proposal mục 8 |
