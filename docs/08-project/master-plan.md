@@ -7,7 +7,7 @@
 | Nội dung | Giá trị |
 | --- | --- |
 | Phiên bản | **Baseline 3.2**, PM duyệt ngày 23/11/2026. Bản 3.0 được duyệt khi ký thỏa thuận ngày 28/09/2026. Bản 3.1 và 3.2 không đổi ngày, giá hay phạm vi. Bản 3.2 bổ sung 5 AC và tham số BR-06 đến BR-10 cho chức năng đã cam kết; các nội dung này là **đề xuất chờ trường xác nhận tại [OQ-09](open-questions.md)**. |
-| Người duyệt | Bản 3.0: PM (Trần Vĩnh Đại) và đại diện Aurora University — Mô phỏng. Bản 3.1 và phần phân bổ giờ QA của bản 3.2: PM duyệt. 5 AC và BR-06 đến BR-10: đại diện nghiệp vụ Aurora University xác nhận tại OQ-09, vì PRD và tiêu chí nghiệm thu đã được trường xác nhận tại MS-01 (Proposal mục 2, 8, 9). Phân loại theo [Change Control](../11-governance/change-control.md#người-duyệt). |
+| Người duyệt | Bản 3.0: PM (Trần Vĩnh Đại) và đại diện Aurora University — Mô phỏng. Bản 3.1 và phần phân bổ giờ QA của bản 3.2: PM duyệt. 5 AC và BR-06 đến BR-10: đại diện nghiệp vụ Aurora University xác nhận tại OQ-09, vì PRD và tiêu chí nghiệm thu đã được trường xác nhận có điều kiện tại MS-01 ngày 06/11/2026 (Mô phỏng, xem [Trạng thái mốc](#trạng-thái-mốc-mô-phỏng); Proposal mục 2, 8, 9). Phân loại theo [Change Control](../11-governance/change-control.md#người-duyệt). |
 | Ngày khởi động | **05/10/2026**, thứ Hai sau khi ký thỏa thuận và nhận tạm ứng 30% ngày 28/09/2026. |
 | Thời gian và mốc cuối | 23 tuần, MS-08 ngày **12/03/2027**, bảo hành đến 11/04/2027. |
 | Sheet baseline | Hướng dẫn, Master Schedule (Gantt) chứa WBS, Milestone Matrix, Resources, RACI & Governance, SLA & Project Metrics, Risk Register, Change Log. |
@@ -17,6 +17,16 @@
 
 GitHub milestone MS-01 đến MS-08 và parent task dẫn tới baseline 3.2 trên nhánh `main`.
 
+## Trạng thái mốc (Mô phỏng)
+
+Bảng này là nơi gốc của trạng thái từng mốc trong tình huống **Mô phỏng**. Câu hỏi mở, giả định, sổ rủi ro, cột Trạng thái của sheet **Master Schedule (Gantt)** và milestone trên GitHub dẫn lại bảng này. Mốc chưa có dòng ở đây vẫn theo lịch baseline 3.2 và chưa có kết quả xác nhận.
+
+| Mốc | Trạng thái | Nội dung đã xác nhận | Còn mở sau xác nhận | Đợt thanh toán | Bằng chứng |
+| --- | --- | --- | --- | --- | --- |
+| MS-01 | **Xác nhận có điều kiện ngày 06/11/2026** | Bản đăng nhập trên Staging theo kịch bản dùng thử WBS 3.9 (FR-AUTH-01, FR-AUTH-06). PRD, Prototype và phạm vi đi kèm theo Proposal mục 5 và 8. PM gửi đủ hồ sơ ngày 30/10/2026, trường phản hồi trong 5 ngày làm việc. | Tham số OQ-03 đến OQ-06 chưa chốt. Trường đồng ý đưa vào danh sách theo dõi theo Proposal mục 8 điểm 4, hạn là cột *Hạn muộn nhất* tại [câu hỏi mở](open-questions.md). AC dùng các tham số này giữ giá trị đề xuất đến khi chốt và được kiểm lại theo kết quả. 5 AC và BR-06 đến BR-10 bổ sung ở baseline 3.2 theo dõi riêng tại OQ-09. | Đợt 2, 20% (140.000.000 VNĐ) đến hạn sau ngày xác nhận theo Proposal mục 7. Ngày thanh toán chưa ghi nhận. | Biên bản xác nhận MS-01 do đại diện nghiệp vụ Aurora University ký, lưu ở kho hồ sơ gửi khách theo [Team Charter mục 3](team-charter.md#3-công-cụ-và-nơi-lưu-thông-tin). Milestone MS-01 trên GitHub đóng cùng ngày. |
+
+Rủi ro R-13 đóng sau xác nhận MS-01. R-07 tiếp tục mở cho tới khi OQ-03 đến OQ-06 và OQ-09 được chốt ([Sổ rủi ro](risk-register.md)).
+
 ## Cách chia milestone
 
 MS-01 giao đăng nhập xuyên suốt từ giao diện đến dữ liệu trên Staging để khách có thể thử sớm. MS-02 mở rộng sang tài khoản và phân quyền. MS-03 và MS-04 nối thành vòng đời Ticket từ phía sinh viên đến cán bộ và quản lý. MS-05 giao Dashboard và CSV sau khi có nghiệp vụ tạo dữ liệu. MS-06 kiểm toàn bộ luồng tích hợp, MS-07 xác nhận UAT và sẵn sàng phát hành, MS-08 giao hệ thống trên Production. Thao tác dùng thử và điều kiện nghiệm thu của từng mốc nằm trong **Milestone Matrix**.
@@ -25,7 +35,7 @@ MS-01 giao đăng nhập xuyên suốt từ giao diện đến dữ liệu trên
 
 ## Phụ thuộc giữa các milestone
 
-Luồng đăng nhập trên Staging cần xong WBS 3.6 trước khi khách dùng thử ở WBS 3.9. Theo dõi môi trường [#52](https://github.com/vinhdai123/UniSupport_Project/issues/52), API [#53](https://github.com/vinhdai123/UniSupport_Project/issues/53), phiên [#54](https://github.com/vinhdai123/UniSupport_Project/issues/54) và ca kiểm [#58](https://github.com/vinhdai123/UniSupport_Project/issues/58) trước khi chốt [#101](https://github.com/vinhdai123/UniSupport_Project/issues/101). Issue ghi hạn nội bộ theo WBS và đầu ra trung gian. MS-01 dùng tài khoản giả lập tạo sẵn. QA nhận UI tối thiểu của #101 trước khi kiểm vòng đầu ở #58. #101 chốt sau hồi quy, quản trị tài khoản và đặt lại mật khẩu được giao tại MS-02.
+Luồng đăng nhập trên Staging cần xong WBS 3.6 trước khi khách dùng thử ở WBS 3.9. Theo dõi môi trường [#52](https://github.com/vinhdai123/UniSupport_Project/issues/52), API [#53](https://github.com/vinhdai123/UniSupport_Project/issues/53), phiên [#54](https://github.com/vinhdai123/UniSupport_Project/issues/54) và ca kiểm [#58](https://github.com/vinhdai123/UniSupport_Project/issues/58) trước khi chốt [#101](https://github.com/vinhdai123/UniSupport_Project/issues/101). Issue ghi hạn nội bộ theo WBS và đầu ra trung gian. MS-01 dùng tài khoản giả lập tạo sẵn. QA nhận UI tối thiểu của #101 trước khi kiểm vòng đầu ở #58. #101 chốt sau hồi quy cuối của MS-01, không chờ chức năng MS-02. Quản trị tài khoản và đặt lại mật khẩu được giao tại MS-02.
 
 MS-04 cung cấp dữ liệu và quyền cho phần tích hợp ở MS-05. Trong lúc chờ xác nhận, WBS 6.4 có thể chuẩn bị cấu trúc CSV, dữ liệu giả lập và ca kiểm. Bước tích hợp với dữ liệu và quyền của bản MS-04 cùng WBS 6.1 phải chờ xác nhận. MS-07 phải hoàn tất trước triển khai Production. Tại MS-08, ký bàn giao và kích hoạt bảo hành chờ khách xác nhận, còn bảo hành tính từ ngày liền sau ngày ký. Tra **Nghiệm thu** để xem việc được chuẩn bị và việc bị chặn theo từng mốc.
 

@@ -21,8 +21,8 @@ Số liệu thực hiện lấy theo [Monitoring](monitoring.md). Báo cáo minh
 | Nội dung | Người theo dõi | Ảnh hưởng | Hạn và bước tiếp theo |
 | --- | --- | --- | --- |
 | Luồng đăng nhập ưu tiên và tài khoản thử cho MS-01 (A-02, R-13) | PM/BA | Nếu chưa chốt cuối tuần 2, WBS 3.3 và 3.6 bị dời, MS-01 có nguy cơ trễ | Đại diện trường xác nhận trước 16/10/2026 |
-| SLA, lịch làm việc, ma trận quyền (OQ-05) | PM/BA | Chặn AC của FR-STF-07, FR-ADM-06, FR-AUTH-04 khi khóa PRD tại MS-01 | Chốt trước 30/10/2026 theo hạn tại câu hỏi mở |
-| Thời hạn mở lại và giới hạn tệp (OQ-03, OQ-04) | PM/BA | Chặn AC và test của FR-STU-01, FR-STU-04 | Chốt trước 30/10/2026 |
+| SLA, lịch làm việc, ma trận quyền (OQ-05) | PM/BA | Chặn AC của FR-STF-07, FR-ADM-06, FR-AUTH-04 khi khóa PRD tại MS-01 | Chốt trước 06/11/2026 (MS-01) theo hạn tại câu hỏi mở |
+| Thời hạn mở lại và giới hạn tệp (OQ-03, OQ-04) | PM/BA | Chặn AC và test của FR-STU-01, FR-STU-04 | Chốt trước 06/11/2026 (MS-01) theo hạn tại câu hỏi mở |
 
 ## Kế hoạch tuần tiếp theo
 
