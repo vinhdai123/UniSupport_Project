@@ -14,7 +14,7 @@
 | Thời gian triển khai | 23 tuần theo [lịch baseline](../08-project/master-plan.md) |
 | Go-live dự kiến | MS-08, tuần 23 theo baseline |
 
-> Project Sponsor: **TBD / Reference Client Brief** nếu chưa được xác nhận trong Proposal.
+> Khách hàng: Aurora University (Mô phỏng). Đầu mối và người có thẩm quyền xác nhận theo [Proposal](../08-project/proposal.docx) mục 8 và [Team Charter](../08-project/team-charter.md). Proposal v2.1 được ký ngày 28/09/2026.
 
 ---
 
