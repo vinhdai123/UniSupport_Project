@@ -114,7 +114,7 @@ Quy tắc 3 trong 4 được thông qua cùng bản 2.4. Thành viên vắng đ�
 
 ### 4.2. Ghi nhận quyết định
 
-Mỗi quyết định được lưu tại Issue hoặc biên bản được liên kết từ Issue, gồm mã theo dõi, nội dung, căn cứ, các phương án, người tham gia, người quyết định, ngày, tài liệu chịu ảnh hưởng và hành động tiếp theo. Các dữ kiện đang chờ xác nhận được ghi `TBD / Pending Confirmation`, cùng người cần xác nhận và hạn dự kiến.
+Mỗi quyết định được lưu tại Issue hoặc biên bản được liên kết từ Issue, gồm mã theo dõi, nội dung, căn cứ, các phương án, người tham gia, người quyết định, ngày, tài liệu chịu ảnh hưởng và hành động tiếp theo. Các dữ kiện đang chờ xác nhận được ghi là **đề xuất**, cùng người cần xác nhận và hạn dự kiến.
 
 Với các điểm PRD đã được review như trạng thái mở lại Ticket, giới hạn tệp, thời hạn mở lại và quyền dữ liệu, người phụ trách yêu cầu dẫn tới rule gốc và quyết định xác nhận. Người phụ trách chất lượng kiểm lại AC và kịch bản test sau khi quyết định được cập nhật.
 

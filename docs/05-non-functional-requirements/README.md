@@ -112,10 +112,12 @@ Trong phạm vi dự án hiện hành, Dev, Test và Staging, kể cả UAT trê
 - When: QA đối chiếu manifest với danh sách tình huống.
 - Then: Có ít nhất một Ticket cho mỗi trạng thái New, In Progress, Pending, Resolved; có và không có tệp; đúng hạn và quá hạn; có và không có CSAT; đủ bộ DT-01, IT-01, DT-02 cho chuyển phòng. Mỗi tình huống thiếu ghi Fail.
 
-### TBD / Pending Confirmation
+### Giá trị còn chờ chốt
 
-- Bộ Mock Data chuẩn của dự án.
-- Cách quản lý và reset Test Data giữa các lần kiểm thử.
+Giá trị dưới đây là **đề xuất**. QA và Tech Lead chuẩn bị, chốt tại [OQ-06](../08-project/open-questions.md) theo [kế hoạch chất lượng](../09-quality/quality-plan.md#xác-nhận-ngưỡng-chất-lượng-oq-06).
+
+- Bộ Mock Data chuẩn: 50 Ticket giả lập phủ đủ tình huống ở AC trên, kèm manifest nguồn.
+- Reset Test Data: khôi phục về manifest trước mỗi vòng kiểm của mốc; QA ghi phiên bản bộ dữ liệu trong kết quả kiểm.
 
 ---
 
@@ -191,13 +193,10 @@ Yêu cầu này áp dụng cho các giao diện người dùng của:
 - When: Ghi lại nội dung Ticket, số đếm Dashboard và tệp CSV, đổi Tiếng Việt ↔ Tiếng Anh rồi ghi lại lần nữa.
 - Then: Nội dung Ticket, số đếm và dữ liệu CSV giống hệt trước khi đổi. Chỉ nhãn giao diện và tên trạng thái hiển thị theo ngôn ngữ.
 
-### TBD / Pending Confirmation
+### Giá trị đã xác định và đề xuất
 
-- Ngôn ngữ mặc định.
-- Cơ chế lựa chọn/chuyển ngôn ngữ.
-- Ngôn ngữ được lưu theo User hay theo phiên sử dụng.
-- Phạm vi dịch đối với nội dung do người dùng nhập.
-- Phạm vi dịch đối với FAQ/Knowledge Base.
+- Ngôn ngữ được lưu theo tài khoản (AC-03). Đổi ngôn ngữ không dịch nội dung người dùng nhập; Ticket, số đếm và CSV giữ nguyên (AC-04).
+- **Đề xuất**, chốt tại [OQ-06](../08-project/open-questions.md): ngôn ngữ mặc định là Tiếng Việt; người dùng chuyển ngôn ngữ bằng nút chọn VI/EN trên thanh đầu trang; FAQ hiển thị đúng nội dung quản trị viên nhập cho từng ngôn ngữ, không dịch tự động.
 - Đơn vị chịu trách nhiệm cung cấp nội dung dịch nghiệp vụ.
 
 ---
@@ -274,13 +273,11 @@ Tất cả các giao diện chính của:
 - When: Thực hiện cùng thao tác đổi trạng thái và xem ghi chú phòng B ở 375px rồi ở 1366px.
 - Then: Kết quả, thông báo lỗi và quyền giống nhau ở hai độ rộng. API trả cùng mã phản hồi.
 
-### TBD / Pending Confirmation
+### Giá trị đã xác định và đề xuất
 
-- Breakpoint cụ thể.
-- Minimum Screen Width.
-- Browser Support Matrix.
-- Mobile Browser được hỗ trợ.
-- Desktop Browser được hỗ trợ.
+- Độ rộng đo và độ rộng tối thiểu: 375px (mobile), 1024px và 1366px (desktop), theo mục [Màn hình dùng để đo NFR giao diện](#màn-hình-dùng-để-đo-nfr-giao-diện) và các AC trên.
+- Trình duyệt dùng để nghiệm thu: Chrome, Edge bản ổn định hiện hành trên desktop; Chrome Android và Safari iOS trên mobile (AC trên).
+- **Đề xuất**, chốt tại [OQ-06](../08-project/open-questions.md): Firefox và Safari desktop trong [sơ đồ kiến trúc](../07-architecture/README.md) được kiểm thêm ở MS-06, không dùng làm điều kiện nghiệm thu các mốc trước.
 - Tablet có được xem là phạm vi bắt buộc hay không.
 
 ---
@@ -371,13 +368,10 @@ Toàn bộ giao diện của UniSupport.
 - When: So sánh cùng Ticket ở S05, S09, S13 và trong CSV.
 - Then: Cùng mã Ticket, tên phòng, trạng thái và định dạng ngày giờ dd/mm/yyyy HH:mm (UTC+7) ở mọi nơi.
 
-### TBD / Pending Confirmation
+### Giá trị đã xác định
 
-- Design System cụ thể.
-- Typography.
-- Color System.
-- Component Library.
-- Spacing System.
+- Thư viện giao diện: React với Tailwind CSS theo [kiến trúc](../07-architecture/README.md).
+- Kiểu chữ, màu, khoảng cách và thành phần dùng chung lấy từ Prototype Figma của WBS 2.3, được xác nhận cùng MS-01 ngày 06/11/2026 (Mô phỏng, [Trạng thái mốc](../08-project/master-plan.md#trạng-thái-mốc-mô-phỏng)). Thay đổi sau đó đi theo Change Control nếu ảnh hưởng màn hình đã giao.
 - Icon Library.
 - Accessibility Standard.
 - Usability Metric cụ thể.
