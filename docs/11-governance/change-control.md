@@ -60,4 +60,6 @@ Khi một Change Request được phê duyệt, các tài liệu sau bắt buộ
 
 ## Tình huống áp dụng Mô phỏng
 
+Mã change request có dạng `CR-xx` (gạch ngang). Mã `CR.01` (dấu chấm) trong [Master Plan](../08-project/master-plan.md#dự-phòng-cho-thay-đổi-và-rủi-ro) là gói giờ dự phòng, không phải một change request.
+
 [CR-01 bổ sung xuất XLSX](https://github.com/vinhdai123/UniSupport_Project/issues/102) minh họa tiếp nhận, phân tích phạm vi, ước lượng, nguồn lực, giá, tiến độ, rủi ro, test và điều kiện cập nhật đồng bộ. CR đang đề xuất, chờ quyết định của các vai trò có thẩm quyền.
