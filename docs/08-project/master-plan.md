@@ -46,6 +46,22 @@ MS-04 cung cấp dữ liệu và quyền cho phần tích hợp ở MS-05. Trong
 
 Các việc kiểm và sửa dự kiến nằm trong WBS và [Báo giá](quotation.xlsx). WBS 3.6/3.5 dùng Q-03, 4.2 dùng Q-04, 4.6 dùng Q-05 và 5.3 dùng Q-06. WBS 6.3–6.4 dùng Q-07/Q-08, 7.2–7.4 dùng Q-08, 8.3–8.4 dùng Q-09/Q-10 và 9.2 dùng Q-10. **Resources** đối chiếu effort theo vai trò, tuần và mốc. Dùng định mức QA ở phần cuối sheet để kiểm sức chứa khi thêm một vòng hồi quy.
 
+**Phần việc dev của AC và quy tắc bổ sung ở baseline 3.2.** 5 AC và BR-06 đến BR-10 làm rõ hành vi của FR đã cam kết, không thêm chức năng. Phần việc dev nằm trong giờ đã phân bổ cho FR đó tại **Resources**, không thêm giờ. Chỉ QA tăng 8 giờ theo Change Log 3.2. Mỗi task ghi phần việc ở mục *Bổ sung baseline 3.2*:
+
+| Nội dung | Task | Mốc | Hạng mục giá |
+| --- | --- | --- | --- |
+| FR-STU-01/AC-04: mã `AU-YYYY-XXXX` không đổi (TS-123) | [#60](https://github.com/vinhdai123/UniSupport_Project/issues/60) | MS-03 | Q-04 |
+| FR-STU-02/AC-03: lọc và tìm kiếm Ticket (TS-124) | [#68](https://github.com/vinhdai123/UniSupport_Project/issues/68) | MS-03 | Q-04 |
+| FR-STU-04/AC-03: lý do mở lại và thông báo cán bộ (TS-125) | [#74](https://github.com/vinhdai123/UniSupport_Project/issues/74) | MS-04 | Q-04, Q-05 |
+| FR-STF-03/AC-04: mức ưu tiên mặc định và quyền đổi (TS-126) | [#64](https://github.com/vinhdai123/UniSupport_Project/issues/64) | MS-04 | Q-05 |
+| FR-STF-05/AC-05: trả lời thông thường kèm thông báo (TS-127) | [#69](https://github.com/vinhdai123/UniSupport_Project/issues/69) | MS-04 | Q-05 |
+| BR-06, BR-07: mật khẩu và xác minh đặt lại | [#56](https://github.com/vinhdai123/UniSupport_Project/issues/56) | MS-02 | Q-03 |
+| BR-08: thao tác ghi nhật ký | [#77](https://github.com/vinhdai123/UniSupport_Project/issues/77) | MS-04 | Q-03 |
+| BR-09: giới hạn ghi chú nội bộ | [#15](https://github.com/vinhdai123/UniSupport_Project/issues/15) | MS-04 | Q-05 |
+| BR-10: gửi lại Email | [#65](https://github.com/vinhdai123/UniSupport_Project/issues/65) | MS-04 | Q-05 |
+
+Khi thêm hoặc đổi một AC, quy tắc trong PRD, PM/BA cập nhật cùng lúc kịch bản test, ma trận truy vết và mục *Bổ sung* của task được ma trận chỉ tới. Nếu Tech Lead đánh giá giờ đã phân bổ không đủ, PM xử lý theo [Change Control](../11-governance/change-control.md).
+
 MS-05 cần bằng chứng Dashboard theo WBS 6.1 và CSV theo WBS 6.4. Dùng [TS-083/095](../06-acceptance/test-scenarios.md) để đối chiếu cùng kỳ/bộ lọc, số đếm và tập mã được phép xuất theo OQ-05. Phạm vi kiểm lần đầu được ghi tại [#22](https://github.com/vinhdai123/UniSupport_Project/issues/22) và đối chiếu với [#90](https://github.com/vinhdai123/UniSupport_Project/issues/90). MS-06 hồi quy CSV trên bản tích hợp và tổng hợp các ngưỡng NFR thuộc mốc đó.
 
 Đề xuất phân bổ trong Q-04 cho tuần bắt đầu 07/12/2026. Tech Lead và QA cần đối chiếu cả phần phân luồng lẫn các đầu việc còn lại trong cùng hai dòng **Resources**.
