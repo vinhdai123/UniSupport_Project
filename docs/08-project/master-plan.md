@@ -46,6 +46,19 @@ MS-04 cung cấp dữ liệu và quyền cho phần tích hợp ở MS-05. Trong
 
 Các việc kiểm và sửa dự kiến nằm trong WBS và [Báo giá](quotation.xlsx). WBS 3.6/3.5 dùng Q-03, 4.2 dùng Q-04, 4.6 dùng Q-05 và 5.3 dùng Q-06. WBS 6.3–6.4 dùng Q-07/Q-08, 7.2–7.4 dùng Q-08, 8.3–8.4 dùng Q-09/Q-10 và 9.2 dùng Q-10. **Resources** đối chiếu effort theo vai trò, tuần và mốc. Dùng định mức QA ở phần cuối sheet để kiểm sức chứa khi thêm một vòng hồi quy.
 
+**Giờ VI/EN và responsive theo module.** Mỗi module làm VI/EN và responsive trong gói của chính module đó. Sheet **Chi tiết effort** của [Báo giá](quotation.xlsx) có dòng "Giao diện VI/EN và responsive" ở mỗi gói. Giờ của dòng này tách từ giờ Frontend của cùng gói, nên giờ từng Q, tổng 3.098 giờ và phân bổ theo tuần trong **Resources** không đổi.
+
+| Hạng mục | Màn hình | Giờ VI/EN và responsive | Vai trò | Mốc |
+| --- | --- | ---: | --- | --- |
+| Q-03 | Khung dùng chung; S01, S02 | 8 + 8 | Senior Frontend; Junior Frontend | MS-01, MS-02 |
+| Q-04 | S04–S07 | 16 | Junior Frontend | MS-03, MS-04 |
+| Q-05 | S08, S09 | 8 | Junior Frontend | MS-04 |
+| Q-06 | S03, S10–S12 | 16 | Junior Frontend | MS-02, MS-04 |
+| Q-07 | S13, S14 | 8 | Junior Frontend | MS-05 |
+| **Tổng** | 14 màn hình | **64** | | |
+
+QA kiểm VI/EN và bố cục của màn hình đã giao ở từng mốc, trong dòng Kiểm thử của gói. WBS 6.3 (Q-08) kiểm đủ 19 AC NFR trên bản đủ 5 module.
+
 **Phần việc dev của AC và quy tắc bổ sung ở baseline 3.2.** 5 AC và BR-06 đến BR-10 làm rõ hành vi của FR đã cam kết, không thêm chức năng. Phần việc dev nằm trong giờ đã phân bổ cho FR đó tại **Resources**, không thêm giờ. Chỉ QA tăng 8 giờ theo Change Log 3.2. Mỗi task ghi phần việc ở mục *Bổ sung baseline 3.2*:
 
 | Nội dung | Task | Mốc | Hạng mục giá |
